@@ -1,0 +1,7 @@
+﻿name = "app-api"
+main = "src/worker.ts"
+compatibility_date = "2024-11-01"
+
+# Bindings you may add later:
+# [vars]
+# API_BASE = "https://example.internal"

@@ -1,0 +1,18 @@
+{
+    "name": "web-ui",
+    "private": true,
+    "workspaces": [
+        "app",
+        "api"
+    ],
+    "scripts": {
+        "dev": "concurrently -k -n APP,API -c blue,magenta \"npm --prefix ./app run dev\" \"npm --prefix ./api run dev:node\"",
+        "dev:cf": "concurrently -k -n APP,API -c blue,magenta \"npm --prefix ./app run dev\" \"npm --prefix ./api run dev:wrangler\"",
+        "build": "npm --prefix ./app run build && npm --prefix ./api run build",
+        "dist:api": "node ./api/dist/server.node.js",
+        "clean": "rd /s /q app\\dist api\\dist api\\.wrangler"
+    },
+    "devDependencies": {
+        "concurrently": "^9.0.0"
+    }
+}
