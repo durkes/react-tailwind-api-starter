@@ -1,11 +1,12 @@
+# Dependencies
+node_modules
+
 # App
-/app/node_modules
 /app/dist
 /app/dist-ssr
 /app/*.local
 
 # API
-/api/node_modules
 /api/.wrangler
 
 # Logs
